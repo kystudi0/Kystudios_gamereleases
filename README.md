@@ -32,8 +32,8 @@ Here you can find:
 2. Select the game you want to play.
 3. Download the latest available version.
 4. Extract the ZIP file if required.
-5. Run the game executable (.exe) or installer.
-6. Enjoy the game!
+5. Run the game installer. (.exe) 
+6. 6. Enjoy the game!
 
 ## 🛠️ Games in Development
 
