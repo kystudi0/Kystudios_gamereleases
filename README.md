@@ -33,7 +33,7 @@ Here you can find:
 3. Download the latest available version.
 4. Extract the ZIP file if required.
 5. Run the game installer. (.exe) 
-6. 6. Enjoy the game!
+6. Enjoy the game!
 
 ## 🛠️ Games in Development
 
